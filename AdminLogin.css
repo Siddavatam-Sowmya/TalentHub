@@ -1,0 +1,95 @@
+/* AdminLogin.css */
+
+/* General styling for the admin login page */
+.admin-login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url('https://img.freepik.com/free-photo/blue-surface-with-study-tools_23-2147864592.jpg'); /* Background image */
+  background-size: cover; /* Ensures the image covers the full screen */
+  background-position: center; /* Centers the image */
+  color: white; /* Text color for better visibility */
+  padding: 20px;
+}
+
+/* Styling for the login box */
+.admin-login-box {
+  background-color: rgba(223, 113, 113, 0.9); /* White background with transparency */
+  padding: 40px 30px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  max-width: 400px; /* Set max-width for the login box */
+  text-align: center;
+}
+
+/* Logo styling */
+.logo {
+  width: 100px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+  margin-bottom: 20px;
+}
+
+/* Heading styling */
+.admin-login-box h2 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+/* Input fields styling */
+.admin-login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+/* Focus state for input fields */
+.admin-login-box input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(40, 110, 167, 0.5);
+  border-color: #2870a7;
+}
+
+/* Login button styling */
+.admin-login-btn {
+  width: 100%;
+  padding: 12px;
+  background-color: #13526f;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for login button */
+.admin-login-btn:hover {
+  background-color: #4d91b0;
+}
+
+/* Error message styling */
+.error-message {
+  color: #150403;
+  font-size: 14px;
+  margin-bottom: 10px;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .admin-login-box {
+    padding: 20px;
+  }
+
+  .admin-login-box h2 {
+    font-size: 1.5em;
+  }
+}

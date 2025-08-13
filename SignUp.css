@@ -1,0 +1,134 @@
+/* Background styling */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Background image styling */
+.background-image {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-image: url('https://img.freepik.com/free-photo/blue-surface-with-study-tools_23-2147864592.jpg');
+  background-size: cover; /* Ensures the image covers the full screen */
+  background-position: center; /* Centers the background image */
+  z-index: -1; /* Places the background behind other content */
+}
+
+/* Signup container */
+.signup-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+  animation: fadeIn 0.6s ease-out;
+}
+
+/* Signup wrapper */
+.login-wrapper {
+  background-color: rgba(223, 113, 113, 0.9);
+  border-radius: 15px;
+  padding: 40px 30px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+  max-width: 400px;
+  width: 100%;
+  animation: fadeIn 0.6s ease-out;
+  text-align: center;
+}
+
+/* Input fields and buttons */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(40, 110, 167, 0.5);
+  border-color: #2870a7;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background-color: #13526f; /* Blue color for sign-up button */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s ease;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #4d91b0;
+}
+
+/* Error message */
+.error-message {
+  color: #272121;
+  font-size: 14px;
+  text-align: center;
+  margin-top: 10px;
+}
+
+/* Link to login page */
+.signup-container p {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.signup-container p a {
+  color: #13526f; /* Blue color for login link */
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.signup-container p a:hover {
+  text-decoration: underline;
+}
+
+/* Link to login (highlighted and placed before sign-up button) */
+.signup-container .login-link {
+  margin-bottom: 20px; /* Space before sign-up button */
+  font-size: 14px;
+  font-weight: bold;
+  text-align: center;
+}
+
+.signup-container .login-link a {
+  color: #13526f;
+  text-decoration: none;
+}
+
+.signup-container .login-link a:hover {
+  text-decoration: underline;
+}
+/* Additional styling for the new fields */
+input[type="text"], select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background-color: #f4f4f4;
+  font-size: 16px;
+  transition: all 0.3s ease;
+}
+
+input[type="text"]:focus, select:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(40, 110, 167, 0.5);
+  border-color: #2870a7;
+}

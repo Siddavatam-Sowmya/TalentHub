@@ -1,0 +1,71 @@
+/* src/Services.css */
+.services {
+    padding: 20px;
+    text-align: center;
+    background-image: url('https://img.freepik.com/free-photo/blue-surface-with-study-tools_23-2147864592.jpg'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+    color: rgb(243, 8, 8);
+}
+
+.services h1 {
+    font-size: 3em;
+    color: #120303;
+}
+
+.services p {
+    margin-bottom: 20px;
+    font-size: 1.5em;
+    animation: fadeInScale 1.11s ease-in-out;
+}
+
+.services-container {
+    background-color: rgba(255, 255, 255, 0.9);
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    display: inline-block;
+}
+
+.services ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.services li {
+    font-size: 1.2em;
+    color: #ee4304;
+    margin: 10px 0;
+    padding: 10px;
+    background-color: rgba(255, 255, 255, 0.5);
+    border-radius: 5px;
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1);
+    cursor: pointer; /* Makes it clear that the items are clickable */
+    transition: background-color 0.3s;
+}
+
+.services li:hover {
+    background-color: rgba(255, 204, 153, 0.7);
+}
+
+/* Styles for the selected service description */
+.service-description {
+    margin-top: 20px;
+    background-color: rgba(255, 255, 255, 0.8);
+    border-radius: 10px;
+    padding: 15px;
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.1);
+    animation: fadeInScale 0.8s ease-in-out;
+}
+
+.service-description h2 {
+    font-size: 2em;
+    color: #120303;
+}
+
+.service-description p {
+    font-size: 1.2em;
+    color: #333;
+}

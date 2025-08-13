@@ -1,0 +1,110 @@
+/* Container styling */
+.upcoming-events-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  animation: fadeInContainer 0.8s ease-out;
+}
+
+.registered-events-container {
+  width: 95%;
+  background-color: #ffffff;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  animation: slideIn 0.8s ease-out;
+}
+
+/* Title styling */
+h1 {
+  font-size: 2em;
+  color: #4CAF50;
+  margin-bottom: 10px;
+  animation: fadeInTitle 0.6s ease-out;
+}
+
+h2 {
+  font-size: 1.5em;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Table styling */
+.events-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.events-table th, .events-table td {
+  padding: 10px;
+  text-align: left;
+  border: 1px solid #ddd;
+}
+
+.events-table th {
+  background-color: #f2f2f2;
+}
+
+.event-row {
+  animation: fadeInRow 0.6s ease-out forwards;
+  opacity: 0;
+}
+
+/* Message styling with animated dot */
+.no-events-message {
+  font-size: 1.2em;
+  color: #888;
+  margin-top: 20px;
+  animation: fadeInMessage 0.8s ease-out;
+  position: relative;
+  display: flex;
+  align-items: center;
+  font-weight: 500;
+}
+
+/* Bouncing dot animation */
+.no-events-message .dot {
+  content: '';
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #FF5733;
+  margin-left: 10px;
+  animation: bounceDot 1.2s infinite ease-in-out;
+}
+
+/* Keyframes for animations */
+@keyframes fadeInContainer {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateY(-10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInRow {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeInMessage {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes fadeInTitle {
+  from { opacity: 0; transform: translateY(-15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Bouncing dot animation */
+@keyframes bounceDot {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}

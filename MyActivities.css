@@ -1,0 +1,146 @@
+/* Overall page styling */
+.my-activities-page {
+    display: flex;
+    justify-content: center; /* Horizontally center */
+    align-items: center; /* Vertically center */
+    min-height: 100vh; /* Full viewport height */
+    background-color: #f7f7f7;
+    padding: 20px;
+  }
+  
+  /* Main content container */
+  .my-activities-container {
+    width: 100%;
+    max-width: 800px; /* Restrict max width for better alignment */
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    animation: fadeInScale 0.8s ease-out;
+    display: flex;
+    flex-direction: column; /* Stack elements vertically */
+    height: auto; 
+    min-height: 300px; /* Set a minimum height */
+    justify-content: space-between; /* Ensure space between content and the button */
+    position: relative;
+    overflow-y: auto; /* Allow scrolling if content overflows */
+    margin: 0 auto; /* Ensure it stays centered */
+  }
+  
+  /* Heading */
+  .my-activities-container h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 28px;
+  }
+  
+  /* Activity summary section (Points display) */
+  .activity-summary {
+    margin-bottom: 30px;
+    text-align: center;
+  }
+  
+  .activity-summary p {
+    font-size: 20px;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  .activity-summary .points {
+    font-size: 24px;
+    color: #4CAF50;
+    font-weight: 700;
+  }
+  
+  /* Event list section */
+  .event-list {
+    margin-bottom: 30px;
+  }
+  
+  .event-list h3 {
+    font-size: 22px;
+    color: #4CAF50;
+    margin-bottom: 15px;
+    font-weight: bold;
+    text-align: center;
+  }
+  
+  .event-list ul {
+    list-style-type: none;
+    padding: 0;
+  }
+  
+  .event-list li {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background-color 0.3s ease;
+  }
+  
+  .event-list li:nth-child(even) {
+    background-color: #f2f2f2;
+  }
+  
+  .event-list li:hover {
+    background-color: #e1f7d5;
+  }
+  
+  .event-list li strong {
+    font-size: 16px;
+    color: #333;
+  }
+  
+  /* Back to Events button styling */
+  .back-to-events-btn {
+    padding: 10px 20px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+    text-align: center;
+    width: 100%; /* Full width */
+    transition: background-color 0.3s ease;
+    margin-top: 20px;
+  }
+  
+  .back-to-events-btn:hover {
+    background-color: #45a049;
+  }
+  
+  /* Keyframes for animations */
+  @keyframes fadeInScale {
+    from {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    to {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+  
+  /* Mobile responsiveness */
+  @media (max-width: 768px) {
+    .my-activities-container {
+      width: 100%;
+      padding: 15px;
+    }
+  
+    .event-list li {
+      font-size: 14px;
+      padding: 10px;
+    }
+  
+    .back-to-events-btn {
+      font-size: 14px;
+    }
+  }
+  

@@ -1,0 +1,95 @@
+/* Activities.css */
+
+/* Background image and container styling */
+.container {
+  background-image: url('https://images.pexels.com/photos/10643696/pexels-photo-10643696.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1');
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative; /* Allow absolute positioning inside */
+}
+
+/* Grid Layout */
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.grid-item {
+  background-color: #fff;
+  padding: 20px;
+  border: 1px solid #dddddd;
+  border-radius: 5px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 1.5em;
+  margin-bottom: 10px;
+}
+
+button {
+  margin-top: 10px;
+  padding: 10px 20px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+/* Notification Badge */
+.notification {
+  position: relative;
+  display: inline-block;
+}
+
+.bell-icon {
+  width: 50px;
+  height: 50px;
+}
+
+.badge {
+  background-color: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 50%;
+  font-size: 12px;
+  position: absolute;
+  top: -5px;
+  right: -5px;
+}
+
+/* Logout Button - Positioned on the left side */
+.logout-button {
+  position: absolute;
+  top: 20px;
+  left: 20px; /* Move the button to the left */
+  padding: 8px 16px;
+  background-color: #b40317;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.logout-button:hover {
+  background-color: #df1825;
+}
+
+/* Arrow next to Logout Button */
+.logout-button .arrow {
+  margin-left: 8px; /* Space between the word 'Logout' and the arrow */
+  font-size: 1.2em;  /* Size of the arrow */
+  vertical-align: middle; /* Align the arrow vertically with the text */
+}
+ 
